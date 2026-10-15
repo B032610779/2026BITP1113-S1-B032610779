@@ -1,6 +1,5 @@
 #include <iostream>
 #include <string>
-#include <iomanip>
 using namespace std;
 
 int main()
@@ -25,7 +24,6 @@ int main()
 	cout << "or " << bigSlice << " large " << caketype << endl;
 	cout << "The price for a pan of small " << caketype << "is RM " << smallPrice;
 	cout << "\nThe price for a pan big" << caketype << " " << "is RM " << bigPrice;
-	cout << endl << endl
-
+	cout << endl << endl;
 	return 0;
 }
